@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Experimental Economics · A Reading List for Beginners | Jianduo Li</title>
+  <meta name="author" content="Jianduo Li">
+  <meta name="description" content="A beginner’s reading list of 20 papers in experimental economics, covering 8 laboratory and 12 field studies. Selected by Jianduo Li.">
+  <link rel="canonical" href="https://experiment.jianduoli.com/">
+  <style>
+    :root {
+      --paper: #fbfaf7;
+      --ink: #20272d;
+      --blue: #224f68;
+      --rust: #b65b39;
+      --line: #d7d9d4;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+    }
+    * { box-sizing: border-box }
+    body {
+      max-width: 1072px;
+      padding: 0 clamp(22px, 5vw, 52px);
+      margin: 0 auto;
+      background: var(--paper);
+      color: var(--ink);
+      font: 18px/1.65 Georgia, "Times New Roman", serif;
+    }
+    a { color: var(--blue); text-underline-offset: .2em; text-decoration-thickness: 1px }
+    a:hover { color: #854022 }
+    a:focus-visible { outline: 3px solid var(--rust); outline-offset: 5px }
+    header, .actions, .key { display: flex; align-items: center }
+    header {
+      min-height: 76px;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--line);
+    }
+    header a { text-decoration: none }
+    .name { color: var(--ink); font-size: 20px; font-weight: bold }
+    .name span { color: #5b686f; font-size: .88em; margin-left: .35em; font-weight: normal }
+    .github, .actions { font: 500 15px/1.35 var(--sans) }
+    .intro {
+      display: grid;
+      grid-template-columns: 1.55fr 1fr;
+      gap: 7%;
+      align-items: center;
+      padding: clamp(62px, 8vw, 100px) 0;
+    }
+    .kicker, h2 {
+      font: 650 12px/1.5 var(--sans);
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--blue);
+      margin: 0;
+    }
+    h1 {
+      font-size: clamp(54px, 7.25vw, 83px);
+      line-height: 1.02;
+      letter-spacing: -.048em;
+      font-weight: normal;
+      margin: 17px 0 24px;
+    }
+    .lead { max-width: 48ch; font-size: clamp(18px, 1.86vw, 21px); line-height: 1.55; margin: 0 }
+    .actions { gap: 24px; flex-wrap: wrap; margin-top: 32px }
+    .open, .download { display: inline-flex; gap: 9px; align-items: center; text-decoration: none; min-height: 48px }
+    .open { background: var(--blue); padding: 0 21px; color: white; border-radius: 4px }
+    .open:hover { color: white; background: #15394f }
+    .download[hidden] { display: none }
+    .download:hover { text-decoration: underline }
+    .actions svg { width: 17px; height: 17px; stroke: currentColor; fill: none; stroke-width: 1.7 }
+    /* One circle per paper, in reading order. */
+    .cover {
+      display: block;
+      position: relative;
+      justify-self: center;
+      width: 88%;
+      max-width: 302px;
+      transform: rotate(4deg);
+      text-decoration: none;
+      color: #1c4153;
+      background: linear-gradient(90deg, #d6cdb9, #f8f2e5 2%, #e8dfcd 4%, #f5eedf 6%, #f8f2e7);
+      border: 1px solid #d8d0bf;
+      box-shadow: -2px 3px 0 #f6f2e9, -3px 4px 0 #d9d4ca, -5px 7px 0 #f7f5ef,
+                  -6px 8px 0 #d7d0c3, -9px 14px 19px #47311414, -10px 24px 42px #47311415;
+      padding: 8% 8% 7% 11%;
+      transition: transform .2s ease;
+    }
+    .cover:hover { transform: rotate(2deg) translateY(-4px); color: #1c4153 }
+    .cover-title { font-size: clamp(27px, 3.4vw, 39px); line-height: 1; letter-spacing: -.04em }
+    .cover-title em { display: block }
+    .dots { display: grid; grid-template-columns: repeat(5,1fr); gap: 6px; margin: 12% 0 }
+    .dots i { aspect-ratio: 1; border-radius: 50%; background: var(--blue) }
+    .dots .lab { background: var(--rust) }
+    .key { border-top: 1px solid #899790; padding-top: 8%; justify-content: space-between; font: 600 12px/1.3 var(--sans); letter-spacing: .04em }
+    .key span:first-child { color: #944226 }
+    .note {
+      display: grid;
+      grid-template-columns: 24% 1fr;
+      gap: 4%;
+      border-top: 1px solid var(--line);
+      padding: 38px 0 56px;
+    }
+    h2 { padding-top: 6px }
+    .note p { margin: 0; max-width: 70ch; color: #424d52; font-size: 17px }
+    .note p + p { margin-top: 10px }
+    @media (max-width: 770px) {
+      header { min-height: 64px }
+      .intro { display: block; padding: 48px 0 40px }
+      .cover { display: none }
+      h1 { font-size: clamp(42px, 12.5vw, 72px); margin: 14px 0 20px }
+      .lead { max-width: 54ch }
+      .actions { gap: 18px; margin-top: 24px; font-size: 14px }
+      .open { padding: 0 15px }
+      .note { display: block; padding: 28px 0 40px }
+      h2 { padding: 0 0 12px }
+    }
+    @media (prefers-reduced-motion: reduce) { .cover { transition: none } }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="name" href="https://jianduoli.com/">Jianduo Li <span lang="zh-CN">李健铎</span></a>
+    <a class="github" href="https://github.com/cp39/Experimental-Economics-Methods-and-Designs">GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+  <main>
+    <section class="intro" aria-labelledby="title">
+      <div>
+        <p class="kicker">A reading list for beginners</p>
+        <h1 id="title">Experimental<br>Economics</h1>
+        <p class="lead">Why do people give to strangers? Does the name on a résumé affect who gets an interview? This collection of 20 papers shows how economists answer such questions in the lab and in the field.</p>
+        <div class="actions">
+          <a class="open" href="reading-list.pdf" target="_blank" rel="noopener">Open reading list
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M5 4h11v11"/></svg>
+          </a>
+          <a class="download" href="reading-list.pdf" download="reading-list.pdf">Download PDF
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v11m-5-5 5 5 5-5M3 13v4h14v-4"/></svg>
+          </a>
+        </div>
+      </div>
+      <a class="cover" href="reading-list.pdf" target="_blank" rel="noopener" aria-label="Open the reading list of 8 lab and 12 field papers (PDF)">
+        <div class="cover-title">Experimental <em>Economics</em></div>
+        <div class="dots" aria-hidden="true">
+          <i class="lab"></i><i></i><i></i><i class="lab"></i><i></i>
+          <i></i><i></i><i class="lab"></i><i></i><i class="lab"></i>
+          <i class="lab"></i><i></i><i class="lab"></i><i></i><i class="lab"></i>
+          <i></i><i></i><i class="lab"></i><i></i><i></i>
+        </div>
+        <div class="key"><span>8 Lab</span><span>12 Field</span></div>
+      </a>
+    </section>
+    <section class="note" aria-labelledby="about">
+      <h2 id="about">About the list</h2>
+      <div>
+        <p>I selected these papers from John A. List’s <a href="https://press.uchicago.edu/ucp/books/book/chicago/E/bo250610513.html"><cite>Experimental Economics: Theory and Practice</cite></a> and my own reading notes. Each entry includes a few keywords and a link to the paper. The ten titles in <strong>bold</strong> are my strongest recommendations.</p>
+        <p>If you plan to focus exclusively on lab or field experiments, I recommend a reading list devoted to that approach.</p>
+      </div>
+    </section>
+  </main>
+  <script>
+    // The local folder keeps the PDF in a subdirectory. GitHub serves it beside this file.
+    if (location.protocol === 'file:') {
+      document.querySelector('.download').hidden = true;
+      document.querySelectorAll('a[href="reading-list.pdf"]').forEach(link => {
+        link.href = 'Running%20Examples/reading-list.pdf';
+      });
+    }
+  </script>
+</body>
+</html>
